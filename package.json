@@ -21,9 +21,10 @@
   "dependencies": {
     "axios": "^1.20.0",
     "commander": "^15.0.0",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "redis": "^6.4.0"
   },
   "bin": {
-  "caching-proxy": "./index.js"
+    "caching-proxy": "./index.js"
   }
 }
